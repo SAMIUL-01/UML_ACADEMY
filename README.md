@@ -2,7 +2,7 @@
 
 A free, static tutorial website built from the lecture sheet **“Software Modeling – UML”** (48 slides; slide material based on Lethbridge & Laganière, 2005). No backend, no login, no build step.
 
-**Live visit:** `https://YOUR-USERNAME.github.io/UML-Academy/` → click **Live Visit → Dashboard**.
+**Live visit:** `https://samiul-01.github.io/UML_ACADEMY/` → click **Live Visit → Dashboard**.
 
 ## Folder structure
 
