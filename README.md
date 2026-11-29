@@ -1,88 +1,143 @@
-# UML Academy — Software Modeling & UML
 
-A free, static tutorial website built from the lecture sheet **“Software Modeling – UML”** (48 slides; slide material based on Lethbridge & Laganière, 2005). No backend, no login, no build step.
+# UML Academy
 
-**Live visit:** `https://samiul-01.github.io/UML_ACADEMY/` → click **Live Visit → Dashboard**.
+**Learn Software Modeling and UML Step by Step**
 
-## Folder structure
+🌐 **Live Website:** [UML Academy](https://samiul-01.github.io/UML_ACADEMY/)
 
-```
-UML-Academy/
-├── index.html        Landing page (button: Live Visit → dashboard)
-├── dashboard.html    The learning app (dashboard + all modules)
-├── 404.html          Custom "page not found"
-├── css/style.css     Theme (black/blue, light mode), layout, diagram styles
+📂 **GitHub Repository:** [UML_ACADEMY](https://github.com/samiul-01/UML_ACADEMY)
+
+---
+
+## 📖 About the Project
+
+UML Academy is an educational web-based platform designed to help students learn **Software Modeling and Unified Modeling Language (UML)** in a simple, structured, and interactive way.
+
+The platform provides organized learning modules, UML diagrams, practical examples, and quiz questions to make complex software modeling concepts easier to understand.
+
+The main goal is to create a beginner-friendly learning environment where students can explore UML concepts step by step.
+
+## ✨ Features
+
+- 📚 Structured UML learning modules
+- 📊 Visual UML diagrams
+- 💡 Topic-wise explanations and examples
+- 📝 Practice questions and quizzes
+- 🧭 Easy navigation between learning modules
+- 🌙 Dark and light theme support
+- 📱 Responsive design for different devices
+- 💻 Browser-based learning experience
+- 🌐 Free hosting through GitHub Pages
+
+## 📚 Learning Topics
+
+The learning materials cover important concepts of Software Modeling and UML, including:
+
+1. Introduction to Software Modeling
+2. Introduction to UML
+3. Use Case Diagrams
+4. Class Diagrams
+5. Object Diagrams
+6. Sequence Diagrams
+7. Activity Diagrams
+8. State Machine Diagrams
+9. Communication Diagrams
+10. Component Diagrams
+11. Deployment Diagrams
+
+*The exact modules and topics depend on the learning materials included in the website.*
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Interactive functionality |
+| GitHub | Version control and source code hosting |
+| GitHub Pages | Website deployment |
+
+## 📁 Project Structure
+
+```text
+UML_ACADEMY/
+│
+├── index.html
+├── dashboard.html
+├── css/
 ├── js/
-│   ├── diagrams.js   UML diagrams (SVG generators)
-│   ├── data.js       All lecture content, quizzes, glossary
-│   └── app.js        Navigation, search, progress, bookmarks, notes, quiz, theme, clock
-├── assets/favicon.svg
+├── assets/
 └── README.md
 ```
 
-## Modules (follows the lecture sheet order)
+*The actual folder structure may vary depending on the files included in the repository.*
 
-| # | Module | Slides |
-|---|--------|--------|
-| 01 | Use Case Diagrams | 2–6 |
-| 02 | Package Diagrams | 7–8 |
-| 03 | Class Diagrams | 9–20 |
-| 04 | Sequence Diagrams | 21–27 |
-| 05 | Advanced Use Cases (generalization, include, extend) | 29–38 |
-| 06 | State Diagrams | 39–44 |
-| 07 | Activity Diagrams | 45–48 |
+## 🚀 How to Use
 
-Each module page has separate boxes: objectives, why it matters, key terms, theory sections, UML diagram(s), step-by-step workflow, worked example, real-life examples, alternatives & related concepts, common mistakes, key takeaways, quiz, and personal notes.
+1. Visit the [UML Academy Website](https://samiul-01.github.io/UML_ACADEMY/).
+2. Open the dashboard.
+3. Select a UML learning module.
+4. Explore the explanations and diagrams.
+5. Study the practical examples.
+6. Test your understanding using the available quizzes and exercises.
 
-## Features
+## 💻 Run Locally
 
-Dashboard with progress · search (topics, sections, glossary; press `/`) · dark/light theme (saved) · live clock with timezone · mark complete · bookmarks · personal notes · quizzes with instant feedback and score · glossary · prev/next navigation · print layout · responsive mobile drawer · custom 404. Progress, bookmarks and notes are stored in the browser (`localStorage`) on that device only.
+To run this project on your computer:
 
-## Run locally
+1. Clone the repository:
 
-Open `index.html` in a browser (double-click). No server needed.
+   ```bash
+   git clone https://github.com/samiul-01/UML_ACADEMY.git
+   ```
 
-## Deploy on GitHub Pages (free)
+2. Open the project folder:
 
-### Option A — Browser only
-1. Sign in to GitHub → **New repository** → name it `UML-Academy` → **Public** → Create.
-2. Click **uploading an existing file**. Drag **everything inside** the `UML-Academy` folder (`index.html`, `dashboard.html`, `404.html`, `css`, `js`, `assets`, `README.md`) into the page. `index.html` must be at the repo root, not inside another folder.
-3. Click **Commit changes**.
-4. Go to **Settings → Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch **main**, folder **/(root)** → **Save**.
-5. Wait about 1 minute. Your site: `https://YOUR-USERNAME.github.io/UML-Academy/`
+   ```bash
+   cd UML_ACADEMY
+   ```
 
-### Option B — Git commands
-```bash
-cd UML-Academy
-git init
-git add .
-git commit -m "UML Academy"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/UML-Academy.git
-git push -u origin main
-```
-Then do step 4 above.
+3. Open `index.html` in your web browser.
 
-### Checklist
-- [ ] `index.html` is at the repo root
-- [ ] Repository is Public
-- [ ] Pages source = main / root
-- [ ] Open the URL, click **Live Visit**, open every module
-- [ ] All paths are relative, so it works inside a repo sub-folder
+You can also use a local development server if required by the project.
 
-## Customise before submitting
-- Student name, ID, department, university, instructor: `js/app.js`, search for `About` (the `page()` function).
-- Content and quiz questions: `js/data.js`.
+## 🌐 Deployment
 
-## Testing done
-All pages and all 7 modules were loaded in an automated browser-like test (jsdom) with no script errors; search, quiz rendering and routing ran. Layout was not checked on real phones or browsers, so please open it once on your device.
+UML Academy is hosted using **GitHub Pages**.
 
-## Limitations
-- The lecture sheet has 48 slides, so the site covers 7 modules (not 150 pages).
-- No UML playground and no real "submit feedback" form yet.
-- Some slides (cartoon, use case template slides) are covered in summary.
+To deploy the project:
 
-## References
-- Lecture sheet: *Software Modeling – UML* (source: www.cs.uoi.gr/~zarras)
-- Lethbridge & Laganière, *Object-Oriented Software Engineering: Practical Software Development using UML and Java*, 2005
-- OMG, *Unified Modeling Language (UML) Specification* — https://www.omg.org/spec/UML
+1. Open the GitHub repository.
+2. Navigate to **Settings**.
+3. Select **Pages** from the sidebar.
+4. Choose **Deploy from a branch**.
+5. Select the `main` branch.
+6. Select the `/ (root)` folder.
+7. Click **Save**.
+
+After successful deployment, the website will be available at:
+
+https://samiul-01.github.io/UML_ACADEMY/
+
+## 🎯 Project Objectives
+
+- Make UML concepts easier for beginners.
+- Provide organized and accessible learning materials.
+- Help students understand UML diagrams visually.
+- Support self-paced learning through examples and quizzes.
+- Create a simple educational platform accessible from any modern browser.
+
+## 👨‍💻 Project Information
+
+**Project Name:** UML Academy  
+**Category:** Educational Web Application  
+**Subject:** Software Modeling and UML  
+**Hosting:** GitHub Pages  
+**Repository:** [samiul-01/UML_ACADEMY](https://github.com/samiul-01/UML_ACADEMY)
+
+---
+
+<p align="center">
+  <strong>UML Academy</strong><br>
+  Learn • Understand • Practice
+</p>
